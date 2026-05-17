@@ -38,7 +38,7 @@ const LoginPage = () => {
       navigate(dest, { replace: true });
     } else {
       if (result.approvalStatus === 'pending') {
-        setPendingMsg('Your account is under review. You'll be notified by email once approved.');
+        setPendingMsg('Your account is under review. You will be notified by email once approved.');
       } else {
         toast.error(result.message);
       }
